@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <title>Estilos para tablas y tablas responsivas con BootStrap 5</title>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link href="ejercicio3.css" rel="stylesheet" />
+  </head>
+  <body>
+    <div class="container-fluid">
+
+      <!-- HEADER -->
+      <div class="row">
+        <div class="col-12 d-block d-sm-none bg-salmon text-center p-2 border border-dark">
+          Header
+        </div>
+        <div class="col-12 d-none d-sm-block d-md-none bg-azulClaro text-start p-2 border border-dark">
+          Header
+        </div>
+        <div class="col-12 d-none d-md-block bg-verde text-start p-2 border border-dark">
+          Header
+        </div>
+      </div>
+
+      <!-- FILA DE NÚMEROS -->
+      <div class="row m-2" style="height: 50vh;">
+        <div class="col-12 col-sm-6 col-md-4 mb-2">
+          <div class="num-1 h-100 d-flex p-5 display-1 fw-bold justify-content-md-center ">
+            1
+          </div>
+        </div>
+
+        <div class="col-12 col-sm-6 col-md-4 mb-2 ">
+          <div class="num-2 h-100 d-flex p-5 display-1 fw-bold justify-content-center justify-content-sm-end justify-content-md-center">
+            2
+          </div>
+        </div>
+
+        <div class="col-12 col-sm-12 col-md-4 mb-2">
+          <div class="num-3 h-100 d-flex p-5 display-1 fw-bold justify-content-end justify-content-sm-center justify-content-md-center ">
+            3
+          </div>
+        </div>
+      </div>
+
+      <!-- FOOTER -->
+      <div class="row m-2">
+        <div class="col-12 col-md-6 mb-2">
+          <div class="gb-amarillo p-2 d-flex border border-dark text-center justify-content-md-end">
+            Footer 1
+          </div>
+        </div>
+
+        <div class="col-12 col-md-6 mb-2">
+          <div class="gb-amarillo p-2 d-flex border border-dark text-center justify-content-md-start">
+            Footer 2
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </body>
+</html>

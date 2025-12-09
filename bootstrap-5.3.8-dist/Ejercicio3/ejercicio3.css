@@ -1,0 +1,48 @@
+
+
+.bg-rosa{
+    background-color: #FD29FC !important;
+}
+.bg-salmon{
+    background-color: #FE9A5D !important;
+}
+.bg-azulito{
+    background-color: #0B24FB !important;
+}
+
+.bg-azulCrema{
+    background-color: #89AADD !important;
+}
+.bg-verde{
+    background-color: #29FE2F !important;
+}
+
+.bg-azulClaro{
+    background-color: #2DFFFE !important;
+}
+
+.gb-gris{
+    background-color:#929292 !important;
+}
+.gb-amarillo{
+    background-color:#FFFE39 !important;
+}
+.gb-rojo{
+    background-color:#FB0D1C !important;
+}
+
+.num-1 { background-color: #FB0D1C; }
+.num-2 { background-color: #2DFFFE; }
+.num-3 { background-color: #FB0D1C; }
+
+@media (min-width: 576px) and (max-width: 767.98px) {
+  .num-1 { background-color: #FB0D1C; }
+  .num-2 { background-color: #FB0D1C; }
+  .num-3 { background-color: #29FE2F; }
+}
+
+@media (min-width: 768px) {
+  .num-1, .num-2, .num-3 { background-color: #FB0D1C; }
+}
+
+
